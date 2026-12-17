@@ -7,8 +7,8 @@ with the backup tin arriving right on cue.
 import os
 
 LINE = (
-    "I ate the last cookie so nobody had to negotiate over it. "
-    "Then Grandma brought out the backup tin."
+    "I took the last cookie hostage so the family would finally "
+    "negotiate; Grandma immediately produced the backup tin."
 )
 
 LIMIT = 120
